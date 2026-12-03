@@ -2,7 +2,7 @@
 opengraphtitle: Front-End Developer Handbook 2018 - Learn the entire JavaScript, CSS and HTML development practice!
 opengraphdescription: A guide for front-end developers to equip themselves with latest learning resources and development tools in front-end engineering.
 ---
-# AVAILABLE NOW: [Front-End Developer Handbook 2019](https://frontendmasters.com/books/front-end-handbook/2019/)
+# AVAILABLE NOW: [Front-End Developer Handbook 2019](https://master.dev/guides/front-end-handbook/2019/)
 
 ***
 
@@ -10,9 +10,9 @@ opengraphdescription: A guide for front-end developers to equip themselves with 
 
 ### Written by [Cody Lindley](http://codylindley.com/)
 
-*Sponsored by [Frontend Masters](https://frontendmasters.com/), advancing your skills with in-depth, modern front-end engineering courses*
+*Sponsored by [Frontend Masters](https://master.dev/), advancing your skills with in-depth, modern front-end engineering courses*
 
-![Front End Handbook 2018 Cover](https://frontendmasters.com/books/front-end-handbook/2018/cover.jpg)
+![Front End Handbook 2018 Cover](https://master.dev/guides/front-end-handbook/2018/cover.jpg)
 
 This is a guide that anyone could use to learn about the practice of front-end development. It broadly outlines and discusses the practice of front-end engineering: how to learn it and what tools are used when practicing it in 2018.
 

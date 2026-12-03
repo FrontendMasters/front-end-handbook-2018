@@ -16,7 +16,7 @@ I'd suggest learning and using the [Chrome web developer tools](https://develope
 
 * [Modern DevTools](https://moderndevtools.com/) [watch][$ + free]
 * [Explore and Master Chrome DevTools](http://discover-devtools.codeschool.com/) [watch]
-* [Mastering Chrome Developer Tools](https://frontendmasters.com/courses/chrome-dev-tools/) [watch][$]
+* [Mastering Chrome Developer Tools](https://master.dev/courses/chrome-dev-tools/) [watch][$]
 * [Using The Chrome Developer Tools](http://www.pluralsight.com/courses/chrome-developer-tools) [watch][$]
 * [Learning Chrome Web Developer Tools](https://www.lynda.com/Chrome-tutorials/Learning-Chrome-Web-Developer-Tools/590844-2.html) [watch][$]
 

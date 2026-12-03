@@ -12,7 +12,7 @@ Below are a few video learning outlets (tech focused) I generally recommend pull
 * [codeschool.com](https://www.codeschool.com/)
 * [egghead.io](https://egghead.io/)
 * [eventedmind.com](https://www.eventedmind.com/)
-* [Frontend Masters](https://frontendmasters.com/)
+* [Frontend Masters](https://master.dev/)
 * [Freecodecamp](https://www.freecodecamp.com)
 * [Khan Academy](https://www.khanacademy.org/computing/computer-programming)
 * [laracasts.com](https://laracasts.com/)
