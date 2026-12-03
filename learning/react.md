@@ -7,7 +7,7 @@
 * [13 things you need to know about React](http://aimforsimplicity.com/post/13-things-you-need-to-know-about-react/) [read]
 * [Tutorial: Intro To React](https://facebook.github.io/react/tutorial/tutorial.html) [read]
 * [ReactJS For Stupid People](http://blog.andrewray.me/reactjs-for-stupid-people/) [read]
-* [Complete Intro to React, v3 (feat. Redux, Router & Flow)](https://frontendmasters.com/courses/react/) [watch][$]
+* [Complete Intro to React, v3 (feat. Redux, Router & Flow)](https://master.dev/courses/react/) [watch][$]
 * [React 🎄](https://react.holiday/) [read]
 * [React Enlightenment](https://www.reactenlightenment.com/) [read]
 * [REACT JS TUTORIAL #1 - Reactjs Javascript Introduction & Workspace Setup](https://www.youtube.com/watch?v=MhkGQAoc7bc&t=6s) [watch]
@@ -26,7 +26,7 @@
 
 ###### NOTES:
 
-Once you have a good handle on React move on to learning a more robust state management solution like [MobX](https://mobx.js.org/). If you are an experienced developer with Functional Programming knowledge look at [Redux](https://redux.js.org/). If you need help understanding the role of state management beyond React's `setState` watch, "[Advanced State Management in React (feat. Redux and MobX)](https://frontendmasters.com/courses/react-state/)".
+Once you have a good handle on React move on to learning a more robust state management solution like [MobX](https://mobx.js.org/). If you are an experienced developer with Functional Programming knowledge look at [Redux](https://redux.js.org/). If you need help understanding the role of state management beyond React's `setState` watch, "[Advanced State Management in React (feat. Redux and MobX)](https://master.dev/courses/react-state/)".
 
 Note below the trends in the React Ecosystem (from npm registry) as you move past React and learn tools that work alongside React.
 

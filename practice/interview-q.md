@@ -16,7 +16,7 @@ Self-directed Training/Education
 
 The individual who is self-directing their education for the purpose of becoming a professional front-end developer should ease themselves into learning the field of front-end development. First, start small and take in what can be found on the internet for free. For example, start by consuming the materials at [MDN "Learn web development"](https://developer.mozilla.org/en-US/docs/Learn), [freecodecamp.org](https://www.freecodecamp.org/), or [Khan Academy](https://www.khanacademy.org/computing/computer-programming/html-css).
 
-With a peek into the world of front-end development completed, one should next invest roughly $30.00 dollars a month into some non-accredited, on-demand, online video courses, and interactive lessons. For example, follow a recommended learning path from [Frontend Masters](https://frontendmasters.com/learn/), [LinkedIn Learning](https://www.linkedin.com/learning/paths/explore-a-career-in-front-end-web-development), or [Pluralsight](https://www.pluralsight.com/paths/building-websites-with-html-css-and-javascript), and try your hand at [codecademy.com](https://www.codecademy.com/learn/paths/web-development).
+With a peek into the world of front-end development completed, one should next invest roughly $30.00 dollars a month into some non-accredited, on-demand, online video courses, and interactive lessons. For example, follow a recommended learning path from [Frontend Masters](https://master.dev/learn/), [LinkedIn Learning](https://www.linkedin.com/learning/paths/explore-a-career-in-front-end-web-development), or [Pluralsight](https://www.pluralsight.com/paths/building-websites-with-html-css-and-javascript), and try your hand at [codecademy.com](https://www.codecademy.com/learn/paths/web-development).
 
 After cutting your teeth on the learning materials just mentioned, and you are determined to continue on, use this Frontend Masters Roadmap & Guides to direct your education on front-end development.
 
@@ -77,17 +77,17 @@ When first starting out working towards a combination of the following resume bu
 7.  Become a speaker at a tech conference or local meetup.
 8.  Join a community of developers and participate. This could be an online community or a local meetup community.
 9.  Have a portfolio of projects or coding contributions you have completed that demonstrate your skill. Simply put, build something you can show, even if you have to build it to only show your talent.
-10. Follow [tips for creating a technical resume](https://frontendmasters.com/blog/technical-resume/).
+10. Follow [tips for creating a technical resume](https://blog.master.dev/technical-resume/).
 
 Interview Preparations
 ----------------------
 
 Use the following resources to prepare for interviews.
 
-*   [Interviewing for Front-End Engineers](https://frontendmasters.com/courses/interviewing-frontend/) 🎥 💵
+*   [Interviewing for Front-End Engineers](https://master.dev/courses/interviewing-frontend/) 🎥 💵
 *   [Front End Interview Handbook](https://yangshun.github.io/front-end-interview-handbook/)
 *   [Tech Interview Handbook](https://github.com/yangshun/tech-interview-handbook)
-*   [Getting a Front-End Developer Job](https://frontendmasters.com/courses/getting-a-job/) 🎥 💵
+*   [Getting a Front-End Developer Job](https://master.dev/courses/getting-a-job/) 🎥 💵
 
 Apply for A Front-end Job
 -------------------------
@@ -145,4 +145,4 @@ On going Professional Resources for Learning
 *   [JAMStack Radio](https://www.heavybit.com/library/podcasts/jamstack-radio/)
 *   [My JavaScript Story](https://topenddevs.com/podcasts/my-javascript-story)
 
-#### We hope you enjoyed this guide! [Upgrade Your Front-End Developer Skills Today with Frontend Masters](https://frontendmasters.com/?utm_source=website&utm_medium=website&utm_campaign=handbook-2018) ❤️
+#### We hope you enjoyed this guide! [Upgrade Your Front-End Developer Skills Today with Frontend Masters](https://master.dev/?utm_source=website&utm_medium=website&utm_campaign=handbook-2018) ❤️
