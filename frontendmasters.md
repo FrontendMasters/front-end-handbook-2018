@@ -1,2 +1,2 @@
-[![Frontend Masters](https://frontendmasters.com/books/front-end-handbook/2018/frontendmasters.jpg)](https://frontendmasters.com/)
+[![Frontend Masters](https://master.dev/guides/front-end-handbook/2018/frontendmasters.jpg)](https://master.dev/)
 

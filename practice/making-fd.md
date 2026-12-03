@@ -26,7 +26,7 @@ Lately a lot of non-accredited, expensive, front-end code schools/bootcamps have
 
 For example if you want to get going today, consuming one or more of the following self-directed resources below can work:
 
-* [Complete Intro to Web Development](https://frontendmasters.com/courses/web-development-v3/) [watch]
+* [Complete Intro to Web Development](https://master.dev/courses/web-development-v3/) [watch]
 * [A Beginner's Guide to Front-End Programming](https://www.springboard.com/learning-paths/beginners-guide-front-end-programming/learn/) [read & watch][free to $]
 * [Become a Front-End Web Developer](https://www.lynda.com/learning-paths/Web/become-a-front-end-web-developer) [watch][$]
 * [Front-End Curriculum](https://gist.github.com/stevekinney/03027e71aac341af14a2) [read]
@@ -37,9 +37,9 @@ For example if you want to get going today, consuming one or more of the followi
 * [Front-End Web Development Quick Start With HTML5, CSS, and JavaScript](http://www.pluralsight.com/courses/front-end-web-app-html5-javascript-css) [watch][$]
 * [Learn Front End Web Development](https://teamtreehouse.com/tracks/front-end-web-development) [watch][$]
 * [Front-End Web Developer Nanodegree](https://www.udacity.com/course/front-end-web-developer-nanodegree--nd001) [watch][$]
-* [Full Stack for Front End Engineers](https://frontendmasters.com/courses/fullstack-v2/) [$]
+* [Full Stack for Front End Engineers](https://master.dev/courses/fullstack-v2/) [$]
 
-If you are not a self motivated individual and need a more structured approach you should consider a [directed learning path](https://frontendmasters.com/learn/).
+If you are not a self motivated individual and need a more structured approach you should consider a [directed learning path](https://master.dev/learn/).
 
 When getting your start, you should fear most things that conceal complexity. Abstractions in the wrong hands can give the appearance of advanced skills, while all the time hiding the fact that a developer has an inferior understanding of the basics or underlying concepts.
 

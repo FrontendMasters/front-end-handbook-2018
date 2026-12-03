@@ -12,7 +12,7 @@
 * [Beautiful Web Type a Showcase of the Best Typefaces from the Google Web Fonts Directory](http://hellohappy.org/beautiful-web-type/) [read]
 * [Quick Guide to Webfonts via @font-face](http://www.html5rocks.com/en/tutorials/webfonts/quick/) [read]
 * [MDN: Web fonts](https://developer.mozilla.org/en-US/docs/Learn/CSS/Styling_text/Web_fonts) [read]
-* [Responsive Typography](https://frontendmasters.com/courses/responsive-typography/) [watch][$]
+* [Responsive Typography](https://master.dev/courses/responsive-typography/) [watch][$]
 * [Typography for the Web](http://www.pluralsight.com/courses/typography-for-web-1790) [watch][$]
 
 ##### Icons:

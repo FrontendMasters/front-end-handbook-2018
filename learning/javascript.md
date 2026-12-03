@@ -22,8 +22,8 @@
 * [Gentle explanation of 'this' keyword in JavaScript](http://rainsoft.io/gentle-explanation-of-this-in-javascript/) [read]
 * [You Don't Know JS: this & Object Prototypes](https://github.com/getify/You-Dont-Know-JS/blob/master/this%20&%20object%20prototypes/README.md#you-dont-know-js-this--object-prototypes) [read]
 * [Modern JavaScript Cheatsheet - Cheatsheet for the JavaScript knowledge you will frequently encounter in modern projects.](https://github.com/mbeaudru/modern-js-cheatsheet) [read]
-* [JavaScript: The Hard Parts](https://frontendmasters.com/courses/javascript-hard-parts/) [watch][$]
-* [Deep Foundations of JavaScript](https://frontendmasters.com/courses/javascript-foundations/) [watch][$]
+* [JavaScript: The Hard Parts](https://master.dev/courses/javascript-hard-parts/) [watch][$]
+* [Deep Foundations of JavaScript](https://master.dev/courses/javascript-foundations/) [watch][$]
 
 ##### Mastering:
 
@@ -32,7 +32,7 @@
 * [Exploring ES6](http://exploringjs.com/es6.html) [read]
 * [You Don't Know JS: ES6 & Beyond](https://github.com/getify/You-Dont-Know-JS/blob/master/es6%20&%20beyond/README.md#you-dont-know-js-es6--beyond) [read]
 * [Understanding ECMAScript 6: The Definitive Guide for JavaScript Developers](https://www.amazon.com/Understanding-ECMAScript-Definitive-JavaScript-Developers/dp/1593277571/ref=as_li_ss_tl?&_encoding=UTF8&tag=fronenddevejo-20&linkCode=ur2&linkId=1ca4f5f23b42aeadad0990ab3bf91ca7&camp=1789&creative=9325) [read][$]
-* [ES6: The Right Parts](https://frontendmasters.com/courses/es6-right-parts/) [watch][$]
+* [ES6: The Right Parts](https://master.dev/courses/es6-right-parts/) [watch][$]
 * [Exploring ES2016 and ES2017](http://exploringjs.com/es2016-es2017.html) [read]
 * [JavaScript Regular Expression Enlightenment](http://codylindley.com/techpro/2013_05_14__javascript-regular-expression-/) [read]
 * [Using Regular Expressions](http://www.lynda.com/Regular-Expressions-tutorials/Using-Regular-Expressions/85870-2.html) [watch][$]
@@ -51,8 +51,8 @@
 * [Mostly adequate guide to FP (in javascript)](https://drboolean.gitbooks.io/mostly-adequate-guide/content/) [read]
 * [Professor Frisby Introduces Composable Functional JavaScript](https://egghead.io/courses/professor-frisby-introduces-composable-functional-javascript) [watch]
 * [JavaScript Allongé](https://leanpub.com/javascriptallongesix) [read][$]
-* [Functional-Lite JavaScript (v2)](https://frontendmasters.com/courses/functional-javascript-v2/) [watch][$]
-* [Hardcore Functional Programming in JavaScript](https://frontendmasters.com/courses/functional-javascript/) [watch][$]
+* [Functional-Lite JavaScript (v2)](https://master.dev/courses/functional-javascript-v2/) [watch][$]
+* [Hardcore Functional Programming in JavaScript](https://master.dev/courses/functional-javascript/) [watch][$]
 
 ##### References/Docs:
 
@@ -104,7 +104,7 @@
 * [The Principles of Object-Oriented JavaScript](http://www.amazon.com/gp/product/1593275404/ref=as_li_tl?ie=UTF8&camp=1789&creative=390957&creativeASIN=1593275404&linkCode=as2&tag=fronenddevejo-20&linkId=NQTZVDOIMJRGMAQM) [read][$]
 * [JavaScript Modules](http://jsmodules.io/cjs.html) [read]
 * [Functional JavaScript: Introducing Functional Programming with Underscore.js](http://www.amazon.com/gp/product/1449360726/ref=as_li_tl?ie=UTF8&camp=1789&creative=390957&creativeASIN=1449360726&linkCode=as2&tag=fronenddevejo-20&linkId=BDQC3FTEB3YXTYCK) [read][$]
-* [The Good Parts of JavaScript and the Web](https://frontendmasters.com/courses/good-parts-javascript-web/) [watch][$]
+* [The Good Parts of JavaScript and the Web](https://master.dev/courses/good-parts-javascript-web/) [watch][$]
 * [High Performance JavaScript (Build Faster Web Application Interfaces)](http://www.amazon.com/Performance-JavaScript-Faster-Application-Interfaces/dp/059680279X/ref=sr_1_1) [read][$]
 
 ##### JS Explorers:
