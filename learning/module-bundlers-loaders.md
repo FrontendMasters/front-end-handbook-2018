@@ -14,7 +14,7 @@
 
 ##### Parcel
 
-* [Parcel](https://parceljs.org/getting_started.html) [read]
+* [Parcel](https://parceljs.org/getting-started/webapp/) [read]
 
 ***
 
